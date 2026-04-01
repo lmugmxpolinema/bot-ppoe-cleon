@@ -1,0 +1,23 @@
+{
+  "name": "bot-pppoe-cleon",
+  "version": "2.0.0",
+  "description": "WhatsApp Bot untuk monitoring PPPoE dan Hotspot menggunakan Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "cek-id": "node cek-id.js"
+  },
+  "keywords": ["whatsapp", "bot", "baileys", "pppoe", "monitoring"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "axios": "^1.13.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^4.2.1",
+    "pino": "^8.19.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
